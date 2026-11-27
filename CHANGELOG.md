@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-07)
+## Unreleased (2026-11-27)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`4018f2d`](https://github.com/stdlib-js/stdlib/commit/4018f2dbc247c41e6ef52ea29de74b18f2a387a6) - **refactor:** use `constants/float64/nan` in `stats/base/dists/frechet/skewness` [(#16883)](https://github.com/stdlib-js/stdlib/pull/16883) _(by Razeen Shaheed)_
 -   [`1340994`](https://github.com/stdlib-js/stdlib/commit/134099429ff8f56fc201542d1b6739f8dd8c183b) - **test:** migrate `stats/base/dists/frechet/skewness` to ULP-based assertions [(#14531)](https://github.com/stdlib-js/stdlib/pull/14531) _(by Athan Reines)_
 -   [`2ab835f`](https://github.com/stdlib-js/stdlib/commit/2ab835f6d0b8721ef7e604d7fdced904bed91443) - **docs:** refactor to use `logEachMap` in examples [(#11485)](https://github.com/stdlib-js/stdlib/pull/11485) _(by Lokesh Ranjan)_
 -   [`18db4f6`](https://github.com/stdlib-js/stdlib/commit/18db4f6ca8230913325b71f53a49ad0aac41b10b) - **bench:** update random value generation for `stats/base/dists/frechet` [(#10335)](https://github.com/stdlib-js/stdlib/pull/10335) _(by Lokesh Ranjan)_
@@ -27,10 +28,11 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Lokesh Ranjan
+-   Razeen Shaheed
 -   Shubham
 
 </section>
